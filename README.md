@@ -4,6 +4,7 @@ call me cougar, valen, delos, or anything rlly!!
 
 im a wasian demiboy Σ(O╻o‧̣̥̇)  
 
+
 ﹆ age::  17
 
 ﹅ pronouns::  he  ／  it  ／  any
@@ -20,7 +21,7 @@ im a wasian demiboy Σ(O╻o‧̣̥̇)
 
 ★ facts about me::  text
 
-     ⌣⌣⌣⌣⌣⌣⌣⌣⌣
+<img width="2048" height="191" alt="image" src="https://github.com/user-attachments/assets/6711516e-ba8c-4fa7-851c-7df2f3182a49" />
 
 ✓ yes::  boundaries
 
@@ -29,5 +30,4 @@ im a wasian demiboy Σ(O╻o‧̣̥̇)
 **?** ask::  boundaries
 
 ❥ only if close::  boundaries
-
-     ⌣⌣⌣⌣⌣⌣⌣⌣⌣
+<img width="2048" height="191" alt="image" src="https://github.com/user-attachments/assets/6711516e-ba8c-4fa7-851c-7df2f3182a49" />
