@@ -24,9 +24,7 @@ im a wasian demiboy Σ(O╻o‧̣̥̇)
 <img width="2048" height="191" alt="image" src="https://github.com/user-attachments/assets/6711516e-ba8c-4fa7-851c-7df2f3182a49" />
 
 ✓ yes::  interacting w me^^
-
 if im being honest, im quite a complex and shy person, 
-
 so sorry if i come off as distant or anything like that (´ ᵕ `˶)
 
 ✗ no::  boundaries
