@@ -27,11 +27,11 @@ im a wasian demiboy Σ(O╻o‧̣̥̇)
 
 ★ likes::  text
 
-
+⋆༺𓆩☠︎︎𓆪༻⋆ 
 
 ☆ dislikes::  text
 
-
+⋆༺𓆩☠︎︎𓆪༻⋆ 
 
 ★ facts about me::  text
 
@@ -47,11 +47,11 @@ if im being honest, im quite a complex and shy person,
 
 so sorry if i come off as distant or anything like that (´ ᵕ `˶)
 
-
+⋆༺𓆩☠︎︎𓆪༻⋆ 
 
 ✗ no::  boundaries
 
-
+⋆༺𓆩☠︎︎𓆪༻⋆ 
 
 **?** ask::  boundaries
 
