@@ -39,7 +39,7 @@ rude people. i also dislike being srsly babied . actually im quite a tolerable p
 
 ★ extraa ::  
 
-im a rivethead of 4 years now and counting!!
+im a rivethead of 4 years now and counting!! green, red, and black r my faveeee colors
 
 
 
