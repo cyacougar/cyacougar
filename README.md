@@ -25,15 +25,11 @@ im a wasian demiboy Σ(O╻o‧̣̥̇)
 
 
 
-★ likes :: 
-
-i rlly like oddities / curiosities, the macabre, animals, music, drawing, gaming, and alawt more
+★ likes :: i rlly like oddities / curiosities, the macabre, animals, music, drawing, gaming, and alawt more
 
 <img width="200" height="25" alt="image" src="https://64.media.tumblr.com/cbba080afb068ca58b77ca5820945845/e0258e17ad2f777d-ae/s500x750/13a3c794eb30da48d7eed16bd3272b7b938e107c.pnj" />
 
-☆ dislikes::  
-
-rude people. i also dislike being srsly babied . actually im quite a tolerable person so i tend to let things slide alot lolol
+☆ dislikes::  rude people. i also dislike being srsly babied . actually im quite a tolerable person so i tend to let things slide alot lolol
 
 <img width="200" height="25" alt="image" src="https://64.media.tumblr.com/cbba080afb068ca58b77ca5820945845/e0258e17ad2f777d-ae/s500x750/13a3c794eb30da48d7eed16bd3272b7b938e107c.pnj" />
 
