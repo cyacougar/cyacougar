@@ -25,7 +25,9 @@ im a wasian demiboy Σ(O╻o‧̣̥̇)
 
 ✓ yes::  interacting w me^^
 
-if im being honest, im quite a complex and shy person so sorry if i come off as distant or anything like that (´ ᵕ `˶)
+if im being honest, im quite a complex and shy person, 
+
+so sorry if i come off as distant or anything like that (´ ᵕ `˶)
 
 ✗ no::  boundaries
 
