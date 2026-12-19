@@ -69,7 +69,7 @@ ai supporters
 
 <img width="200" height="25" alt="image" src="https://64.media.tumblr.com/cbba080afb068ca58b77ca5820945845/e0258e17ad2f777d-ae/s500x750/13a3c794eb30da48d7eed16bd3272b7b938e107c.pnj" />
 
-**?** ask::  boundaries
+**?** ask::  if there r any questions, feel free 2 ask me! im always open to talking things out 2 ppl 
 
 ❥ only if close::  boundaries
 <img width="2048" height="191" alt="image" src="https://github.com/user-attachments/assets/6711516e-ba8c-4fa7-851c-7df2f3182a49" />
