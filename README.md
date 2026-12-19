@@ -11,4 +11,4 @@ idk what to put here so...
 
 
 
-<img width="300" height="300" alt="[image" src="https://github.com/user-attachments/assets/b3f58a6f-3995-49de-bf9b-936d47e4695e](https://64.media.tumblr.com/921d3ecdda4680fc92d1d621e5deb94d/8be8fe5805fd2936-1f/s2048x3072/89f662e9899aa867e743db5783a591d61ff66c8d.pnj)" />
+<img width="300" height="300" alt="[image" https://64.media.tumblr.com/921d3ecdda4680fc92d1d621e5deb94d/8be8fe5805fd2936-1f/s2048x3072/89f662e9899aa867e743db5783a591d61ff66c8d.pnj>
