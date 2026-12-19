@@ -31,7 +31,7 @@ im a wasian demiboy Σ(O╻o‧̣̥̇)
 
 ☆ dislikes::  text
 
-⋆༺𓆩☠︎︎𓆪༻⋆ 
+<img width="200" height="25" alt="image" src="https://64.media.tumblr.com/cbba080afb068ca58b77ca5820945845/e0258e17ad2f777d-ae/s500x750/13a3c794eb30da48d7eed16bd3272b7b938e107c.pnj" />
 
 ★ facts about me::  text
 
@@ -47,11 +47,11 @@ if im being honest, im quite a complex and shy person,
 
 so sorry if i come off as distant or anything like that (´ ᵕ `˶)
 
-⋆༺𓆩☠︎︎𓆪༻⋆ 
+<img width="200" height="25" alt="image" src="https://64.media.tumblr.com/cbba080afb068ca58b77ca5820945845/e0258e17ad2f777d-ae/s500x750/13a3c794eb30da48d7eed16bd3272b7b938e107c.pnj" />
 
 ✗ no::  boundaries
 
-⋆༺𓆩☠︎︎𓆪༻⋆ 
+<img width="200" height="25" alt="image" src="https://64.media.tumblr.com/cbba080afb068ca58b77ca5820945845/e0258e17ad2f777d-ae/s500x750/13a3c794eb30da48d7eed16bd3272b7b938e107c.pnj" />
 
 **?** ask::  boundaries
 
