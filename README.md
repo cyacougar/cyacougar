@@ -15,7 +15,7 @@ im a wasian demiboy and a fanartist Σ(O╻o‧̣̥̇)
 
 
 
-﹆ sexuality::  queer   ／  gay (nwlnw)
+﹆ sexuality::  queer.
 
 
 
