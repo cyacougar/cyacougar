@@ -7,7 +7,7 @@ call me cougar, valen, delos, or anything rlly!!
 im a wasian demiboy and a fanartist Σ(O╻o‧̣̥̇)  
 
 
-﹆ age::  17
+﹆ age::  17 (3/31/09)
 
 
 
